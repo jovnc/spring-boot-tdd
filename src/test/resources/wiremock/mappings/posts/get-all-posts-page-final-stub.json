@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/posts",
+    "queryParameters": {
+      "limit": { "equalTo": "30" },
+      "skip":  { "equalTo": "60" }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json" },
+    "bodyFileName": "posts/get-all-posts-page-final.json"
+  }
+}
